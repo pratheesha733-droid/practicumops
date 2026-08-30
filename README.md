@@ -19,3 +19,10 @@ uvicorn main:app --reload
 Health checks: `http://localhost:8000/health` and `http://localhost:8000/readiness`.
 
 Run tests with `pytest` from `backend`.
+Run tests with `pytest` from the `backend` directory.
+
+## Testing
+
+From the `backend` directory, run:
+
+pytest tests/ -q
