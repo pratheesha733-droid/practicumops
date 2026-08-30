@@ -1,0 +1,7 @@
+fastapi>=0.116,<1.0
+uvicorn[standard]>=0.35,<1.0
+pydantic-settings>=2.10,<3.0
+google-cloud-firestore>=2.21,<3.0
+google-adk==2.8.0
+pytest>=8.4,<9.0
+httpx>=0.28,<1.0
